@@ -12,7 +12,7 @@ I'm a software engineer passionate about building reliable, efficient, and user-
 - 🎯 Interested in **Backend Engineering and System Design**
 - 💼 Open to **Java and Full-Stack Developer opportunities**
 - 🌐 Portfolio: [Visit my portfolio](https://aakash-porfolio.vercel.app/)
-- 📫 Email: [apg8128@gmail.com](mailto:apg8128@gmail.com)
+- 📫 Email: [apg8128@gmail.com]
 
 ## 🛠️ Tech Stack
 
@@ -74,9 +74,6 @@ I'm a software engineer passionate about building reliable, efficient, and user-
 <p align="left">
   <a href="https://www.linkedin.com/in/aakashprajapati2/">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="48" height="48"/>
-  </a>&nbsp;&nbsp;
-  <a href="mailto:apg8128@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="48" height="48"/>
   </a>&nbsp;&nbsp;
   <a href="https://aakash-porfolio.vercel.app/">
     <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Portfolio" width="48" height="48"/>
