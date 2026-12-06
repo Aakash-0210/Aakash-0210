@@ -55,20 +55,6 @@ I'm a software engineer passionate about building reliable, efficient, and user-
 - Data Structures and Algorithms
 - System Design Fundamentals
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aakash-0210&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aakash-0210&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Aakash-0210&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-</p>
-
 ## 🤝 Connect With Me
 
 <p align="left">
